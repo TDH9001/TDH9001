@@ -1,8 +1,3 @@
-Updated all clickable badges to use HTML `<a href="..." target="_blank" rel="noopener noreferrer">` tags so they open in a new tab/window whenever clicked.
-
-> **Heads-up on GitHub:** GitHub's Markdown sanitizer automatically strips `target="_blank"` on `github.com` (they intentionally leave opening a new tab up to the visitor via middle-click / `Ctrl+Click`). Keeping `target="_blank" rel="noopener noreferrer"` is still good practice so it works automatically if you embed or render this README elsewhere.
-
-```markdown
 # Mohamed Yehia (`TDH9001`) 👋
 
 **Flutter Developer · Computer Science Graduate · Coding Instructor**  
@@ -25,18 +20,18 @@ Computer Science graduate from **Ain Shams University (Faculty of Science)** spe
 **Core & Architecture**  
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![BLoC / Cubit](https://img.shields.io/badge/BLoC%20%2F%20Cubit-00A896?style=flat-square&logo=flutter&logoColor=white)
-![MVVM](https://img.shields.io/badge/MVVM%20%C2%B7%20Repository-334155?style=flat-square)
+![BLoC & Cubit](https://img.shields.io/badge/BLoC%20%26%20Cubit-00A896?style=flat-square&logo=flutter&logoColor=white)
+![MVVM & Repository](https://img.shields.io/badge/MVVM%20%26%20Repository-334155?style=flat-square)
 ![go_router](https://img.shields.io/badge/go__router-02569B?style=flat-square&logo=flutter&logoColor=white)
-![l10n / ARB](https://img.shields.io/badge/l10n%20%2F%20ARB%20(AR%2FEN)-334155?style=flat-square)
+![Flutter l10n](https://img.shields.io/badge/Flutter%20l10n-AR%20%26%20EN-334155?style=flat-square)
 
 **Backend, Data & Cloud**  
 ![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%C2%B7%20Auth%20%C2%B7%20Edge%20Functions%20%C2%B7%20RLS-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Cloudflare R2](https://img.shields.io/badge/Cloudflare-R2%20%C2%B7%20CDN-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare-R2%20%26%20CDN-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-334155?style=flat-square)
 ![Secure Storage](https://img.shields.io/badge/Secure%20Storage-334155?style=flat-square)
-![Dio & REST](https://img.shields.io/badge/Dio%20%2F%20REST%20APIs-334155?style=flat-square)
+![Dio & REST APIs](https://img.shields.io/badge/Dio%20%26%20REST%20APIs-334155?style=flat-square)
 
 **Release & Deployment**  
 ![Google Play](https://img.shields.io/badge/Google%20Play-AAB%20%C2%B7%20Signing%20%C2%B7%20Rollouts-01875F?style=flat-square&logo=googleplay&logoColor=white)
@@ -104,4 +99,3 @@ Open to **Flutter engineering roles**, **technical consulting**, and **client pr
 
 - **LinkedIn:** <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener noreferrer">linkedin.com/in/YOUR-LINKEDIN</a>
 - **Email:** <a href="mailto:your.email@example.com" target="_blank" rel="noopener noreferrer">your.email@example.com</a>
-```
